@@ -1,0 +1,103 @@
+from pptx import Presentation
+from pptx.util import Inches
+
+# Create presentation
+ppt = Presentation()
+
+# Function to add slide
+def add_slide(title, content):
+    layout = ppt.slide_layouts[1]
+    slide = ppt.slides.add_slide(layout)
+    slide.shapes.title.text = title
+    slide.placeholders[1].text = content
+
+# Slide 1
+slide_layout = ppt.slide_layouts[0]
+slide = ppt.slides.add_slide(slide_layout)
+slide.shapes.title.text = "Task-Oriented vs Open-Domain Conversational Agents"
+slide.placeholders[1].text = "Artificial Intelligence\nPrepared by: Your Name"
+
+# Slide 2
+add_slide("Introduction",
+          "Conversational agents interact using natural language.\n"
+          "Used in apps and websites.\n"
+          "Types: Task-Oriented and Open-Domain.")
+
+# Slide 3
+add_slide("Task-Oriented Agents",
+          "Perform specific tasks.\n"
+          "Limited domain.\n"
+          "Goal-focused interaction.")
+
+# Slide 4
+add_slide("Features",
+          "Goal-driven\n"
+          "Predefined responses\n"
+          "High accuracy\n"
+          "Limited flexibility")
+
+# Slide 5
+add_slide("Examples",
+          "Ticket booking\n"
+          "Food ordering\n"
+          "Customer support\n"
+          "Banking bots")
+
+# Slide 6
+add_slide("Advantages",
+          "Fast\n"
+          "Efficient\n"
+          "Reliable")
+
+# Slide 7
+add_slide("Disadvantages",
+          "Limited scope\n"
+          "Cannot handle unexpected queries\n"
+          "Less flexible")
+
+# Slide 8
+add_slide("Open-Domain Agents",
+          "General conversation\n"
+          "Wide topics\n"
+          "Not task-specific")
+
+# Slide 9
+add_slide("Features",
+          "Flexible\n"
+          "Dynamic responses\n"
+          "Uses AI/ML\n"
+          "Large data")
+
+# Slide 10
+add_slide("Examples",
+          "Virtual assistants\n"
+          "AI chatbots\n"
+          "Q&A systems")
+
+# Slide 11
+add_slide("Advantages",
+          "Multi-topic discussion\n"
+          "Human-like interaction\n"
+          "Engaging")
+
+# Slide 12
+add_slide("Disadvantages",
+          "May give wrong answers\n"
+          "Hard to control\n"
+          "Needs more data")
+
+# Slide 13
+add_slide("Comparison",
+          "Task-Oriented: Specific, Accurate, Less flexible\n"
+          "Open-Domain: General, Flexible, Complex")
+
+# Slide 14
+add_slide("Conclusion",
+          "Task-oriented for services\n"
+          "Open-domain for conversation\n"
+          "Both are important in AI")
+
+# Save PPT
+ppt.save("Conversational_Agents.pptx")
+
+print("PPT created successfully!")
